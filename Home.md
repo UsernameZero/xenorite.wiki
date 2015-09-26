@@ -1,3 +1,4 @@
+![Xenorite Mod](http://i.imgur.com/QJwiowI.png)
 # Welcome to the Xenorite wiki!
 
 ***
